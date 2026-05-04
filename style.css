@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(94, 175, 222);
+    
+}
+
+h1{
+    color: rgb(202, 202, 94);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+
+}
+
+.contaneir{
+    text-align: center;
+}
+
+p{
+    color: white;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
